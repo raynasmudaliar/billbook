@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#9d2757">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bill Book">
+<title>Bill Book</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="view"></main>
+<div id="toast" role="status" hidden></div>
+<nav aria-label="Main">
+  <a href="#today">Sales</a>
+  <a href="#new">New bill</a>
+  <a href="#items">Items</a>
+  <a href="#shop">Shop</a>
+</nav>
+<script src="money.js"></script>
+<script src="qr.js"></script>
+<script src="db.js"></script>
+<script src="backup.js"></script>
+<script src="billimage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
